@@ -1,8 +1,14 @@
-# reflar/cookie-consent (Archive)
+# reflar-cookie-consent (Archive)
 
-> **Read-only archive of released versions of reflar/cookie-consent.** Not for installation: use [Packagist](https://packagist.org/packages/reflar/cookie-consent) or the [upstream repository](https://github.com/ReFlar/cookie-consent).
+> **Read-only archive of released versions for reflar/cookie-consent, zaptech/cookie-consent.** Not for installation: use Packagist or the [upstream repository](https://github.com/ReFlar/cookie-consent).
 
-**16** versions archived · Latest: [`2.0.0-beta.1`](https://github.com/flarchive/reflar-cookie-consent/tree/archive/v2.0.0-beta.1) (stable: [`0.1.0`](https://github.com/flarchive/reflar-cookie-consent/tree/archive/v0.1.0)) · License: `MIT` · Flarum: `^2.0.0`
+**16** versions archived · Latest: [`0.1.0`](https://github.com/flarchive/reflar-cookie-consent/tree/archive/v0.1.0) · License: `MIT` · Flarum: `^0.1.0-beta.8`
+
+## Linked Packages
+
+This canonical archive repository hosts releases for the following Packagist packages:
+- [`reflar/cookie-consent`](https://packagist.org/packages/reflar/cookie-consent)
+- [`zaptech/cookie-consent`](https://packagist.org/packages/zaptech/cookie-consent)
 
 ## Archived Versions
 
@@ -21,7 +27,10 @@
 
 [View all 16 versions](https://github.com/flarchive/reflar-cookie-consent/tags)
 
-Catalog entry: [packages/reflar-cookie-consent.json](https://github.com/flarchive/archive-index/blob/main/packages/reflar-cookie-consent.json)
+## Catalog entries
+
+- [`reflar/cookie-consent`](https://github.com/flarchive/archive-index/blob/main/packages/reflar-cookie-consent.json)
+- [`zaptech/cookie-consent`](https://github.com/flarchive/archive-index/blob/main/packages/zaptech-cookie-consent.json)
 
 ## About this archive
 
